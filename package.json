@@ -24,6 +24,7 @@
     "art": "node scripts/art.mjs",
     "bench": "tsx scripts/bench.ts",
     "autopilot": "tsx scripts/autopilot.ts",
+    "og": "tsx scripts/og.ts",
     "smoke": "node scripts/smoke.mjs"
   },
   "dependencies": {

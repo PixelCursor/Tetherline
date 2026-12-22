@@ -30,6 +30,7 @@ npm run artsheet -- --filter=obstacle --scale 2   # sheet of the SVG sprites
 npm run listen       # offline audio render (music part)
 npm run smoke [-- --no-build]   # menu, drone checkpoint, belts, deco picking, drag areas, recipe panel, tutorial clicks, views
 npm run autopilot [-- --seeds 1,7 --minutes 90 --size medium --quiet]   # whole rounds headless with the bot, log per minute
+npm run og                 # link preview public/og.jpg: the bot plays a round, the finished base is photographed
 npm run test:bot     # seed 1, two game hours: the bot must win within 90 minutes with no stall over 20 (2-4 min real time, not in test:run)
 ```
 
