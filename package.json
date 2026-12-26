@@ -28,7 +28,7 @@
     "smoke": "node scripts/smoke.mjs"
   },
   "dependencies": {
-    "@fontsource-variable/manrope": "^5.3.0",
+    "@fontsource-variable/manrope": "^6.0.0",
     "pixi.js": "^8.23.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
