@@ -19,10 +19,34 @@
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="canonical" href="https://tetherline.pixel-cursor.com/" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <style>
+      /* In the HTML for crawlers and readers without JavaScript; the game replaces it at start.
+         It waits a moment before it shows, so a quick load never flashes it, and it sits below "Landing". */
+      #ui .boot-intro { position: fixed; top: 58%; right: 0; bottom: 0; left: 0; max-width: 34rem; margin: 0 auto; padding: 0 1.5rem 1.5rem; overflow: auto; text-align: center; font-size: var(--text-sm); line-height: 1.6; color: var(--color-muted); animation: boot-intro-in 0s 1.5s both !important; }
+      #ui .boot-intro h1 { margin: 0 0 0.5rem; font-size: var(--text-md); color: var(--color-ink); }
+      #ui .boot-intro p { margin: 0 0 0.75rem; }
+      #ui .boot-intro a { color: inherit; }
+      @keyframes boot-intro-in { from { visibility: hidden; } }
+    </style>
+    <noscript>
+      <style>
+        /* Without JavaScript nothing is landing, and the links must stay clickable above the notice. */
+        #ui .boot { display: none; }
+        #ui .boot-intro { z-index: 1; animation: none !important; }
+      </style>
+    </noscript>
   </head>
   <body>
     <div id="world"></div>
-    <div id="ui"><div class="boot" role="status">Landing</div></div>
+    <div id="ui">
+      <div class="boot" role="status">Landing</div>
+      <main class="boot-intro">
+        <h1>Tetherline</h1>
+        <p>A factory builder in your browser, for players who like to plan production lines: drill ore, lay belts, smelt and craft, run power and pipes, and raise a Space Elevator in a one-hour round.</p>
+        <p>There are no enemies and no fail state. Runs are saved on your device, with no account, backend or telemetry.</p>
+        <p><a href="https://pixel-cursor.com" target="_blank" rel="noopener noreferrer">PixelCursor</a></p>
+      </main>
+    </div>
     <noscript><div class="boot">Tetherline runs in your browser and needs JavaScript.</div></noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
